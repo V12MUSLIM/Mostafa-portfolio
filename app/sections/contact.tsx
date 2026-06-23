@@ -8,24 +8,24 @@ const contactLinks = [
     id: "phone",
     label: "Direct / WhatsApp",
     value: "+20 10 2860 8911",
-    href: "https://wa.me/201028608911", // Direct WhatsApp link
-    bgColor: "bg-[#FFDE59]", // Yellow
+    href: "https://wa.me/201028608911", // Already perfect!
+    bgColor: "bg-[#FFDE59]", 
     rotation: "-rotate-1",
   },
   {
     id: "email",
     label: "Email",
-    value: "your.email@example.com", // PLACEHOLDER
-    href: "mailto:your.email@example.com",
-    bgColor: "bg-pink-400", // Pink
+    value: "moustafalee27@gmail.com", 
+    href: "mailto:moustafalee27@gmail.com", // ✅ Added mailto: protocol
+    bgColor: "bg-pink-400", 
     rotation: "rotate-1",
   },
   {
     id: "linkedin",
     label: "LinkedIn",
-    value: "linkedin.com/in/yourprofile", // PLACEHOLDER
-    href: "https://linkedin.com/in/yourprofile",
-    bgColor: "bg-blue-400", // Blue
+    value: "www.linkedin.com/in/mustafa-mohammed22", 
+    href: "https://www.linkedin.com/in/mustafa-mohammed22", // ✅ Added https:// protocol
+    bgColor: "bg-blue-400", 
     rotation: "-rotate-2",
   },
 ];
@@ -68,7 +68,7 @@ export default function Contact() {
             >
               <a 
                 href={contact.href} 
-                target="_blank" 
+                target="_blank"
                 rel="noopener noreferrer"
                 className="flex flex-col items-center justify-center h-full text-black outline-none"
               >

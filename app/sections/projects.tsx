@@ -91,7 +91,7 @@ export default function Projects() {
                 {project.title}
               </h3>
               
-              <p className="text-black font-bold mb-8 flex-grow leading-snug text-sm md:text-base">
+              <p className="text-black font-bold mb-8 grow leading-snug text-sm md:text-base">
                 {project.description}
               </p>
 
@@ -100,7 +100,7 @@ export default function Projects() {
                 {project.techStack.map((tech) => (
                   <span 
                     key={tech} 
-                    className="bg-black border-2 border-black px-3 py-1 text-xs font-bold uppercase shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]"
+                    className="bg-black text-white border-2 border-black px-3 py-1 text-xs font-bold uppercase shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]"
                   >
                     {tech}
                   </span>
